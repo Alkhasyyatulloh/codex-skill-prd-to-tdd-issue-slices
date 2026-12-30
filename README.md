@@ -1,5 +1,10 @@
 # Prd To TDD Issue Slices Skill for ChatGPT/Codex
 
+![MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 A PRD to TDD issue slices skill for ChatGPT/Codex that turns a PRD into vertical issue slices each with test-first acceptance criteria.
 
 This PRD to TDD issue slices is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable PRD to TDD issue slices workflow instead of improvising each time.
